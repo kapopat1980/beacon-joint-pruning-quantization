@@ -1,5 +1,7 @@
 # BEACON — Budget-exact joint channel pruning and mixed-precision quantization
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25124587.svg)](https://doi.org/10.5281/zenodo.25124587)
+
 Code, per-run logs and figures for the manuscript
 
 > **Budget-Exact Joint Channel Pruning and Mixed-Precision Quantization for Real-Time Audio, Image and Inertial-Sensor Inference on Mobile Hardware**
@@ -69,7 +71,9 @@ Full tables, ablations, statistical tests and latency are in the paper and in `r
 
 ## Citation
 
-See `CITATION.cff`. Please cite the journal article once published.
+Software archive: Popat, K., & Patil, L. (2026). *BEACON: Budget-exact joint channel pruning and mixed-precision quantization for real-time audio, image and inertial-sensor inference* (v1.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25124587
+
+See also `CITATION.cff`. Please cite the journal article once published.
 
 ## License
 
