@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "BEACON: Budget-exact joint channel pruning and mixed-precision quantization for real-time audio, image and inertial-sensor inference"
+version: 1.0.0
+date-released: 2026-12-12
+license: MIT
+authors:
+  - family-names: Popat
+    given-names: Kalpesh
+    affiliation: "Faculty of Computer Applications, Marwadi University, Rajkot, India"
+    orcid: "https://orcid.org/0000-0002-3818-3717"
+  - family-names: Patil
+    given-names: Lakhichand
+    affiliation: "Department of Computer Applications, Fergusson College (Autonomous), Pune, India"
+    orcid: "https://orcid.org/0009-0009-7172-7040"
+keywords:
+  - model compression
+  - mixed-precision quantization
+  - structured pruning
+  - dynamic programming
+  - on-device inference
+  - TinyML

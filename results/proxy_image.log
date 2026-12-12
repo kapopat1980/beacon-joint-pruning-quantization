@@ -1,0 +1,3 @@
+pretrain done 0s
+FP32 acc=0.9242  A8-only acc=0.9235  N_W=121232
+sensitivity tables 343s

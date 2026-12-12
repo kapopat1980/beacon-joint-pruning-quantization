@@ -1,0 +1,17 @@
+pretrain done 0s
+FP32 acc=0.9460  A8-only acc=0.9460  N_W=135056
+sensitivity tables 585s
+B=4 beacon allocation 310s picked=joint joint=['0.0025'] bits=['0.0025']
+B=4 Proposed       acc=0.9420 (pre 0.9360) size=68.31KB CR=7.7 macs=14.10M bits=[8, 4, 4, 4, 4, 3] keeps=[16, 32, 64, 64, 128] 92s
+B=3 beacon allocation 495s picked=joint joint=['0.0137', '0.0135'] bits=['0.0638']
+B=3 Proposed       acc=0.9240 (pre 0.8860) size=51.60KB CR=10.2 macs=13.45M bits=[5, 6, 5, 3, 3, 8] keeps=[16, 32, 64, 64, 96] 67s
+B=3 Prop-noKD      acc=0.9220 (pre 0.8860) size=51.60KB CR=10.2 macs=13.45M bits=[5, 6, 5, 3, 3, 8] keeps=[16, 32, 64, 64, 96] 48s
+B=3 Prop-bitsOnly  acc=0.9400 (pre 0.7320) size=51.91KB CR=10.2 macs=14.10M bits=[8, 6, 4, 2, 3, 6] keeps=[16, 32, 64, 64, 128] 65s
+B=3 Prop-L1rank    acc=0.9400 (pre 0.8900) size=51.60KB CR=10.2 macs=13.45M bits=[5, 6, 5, 3, 3, 8] keeps=[16, 32, 64, 64, 96] 93s
+B=2 beacon allocation 560s picked=joint joint=['0.2443', '0.1732', '0.1019'] bits=['0.9958']
+B=2 Proposed       acc=0.9360 (pre 0.9100) size=35.29KB CR=15.0 macs=12.81M bits=[5, 6, 3, 3, 2, 8] keeps=[16, 32, 64, 64, 64] 92s
+B=2 Prop-noKD      acc=0.9140 (pre 0.9100) size=35.29KB CR=15.0 macs=12.81M bits=[5, 6, 3, 3, 2, 8] keeps=[16, 32, 64, 64, 64] 73s
+B=2 Prop-bitsOnly  acc=0.9040 (pre 0.0980) size=35.43KB CR=14.9 macs=14.10M bits=[2, 2, 2, 2, 2, 2] keeps=[16, 32, 64, 64, 128] 94s
+B=1.5 beacon allocation 489s picked=joint joint=['0.3336', '0.2921', '0.4158'] bits=[]
+B=1.5 Proposed       acc=0.9100 (pre 0.4620) size=26.96KB CR=19.6 macs=10.75M bits=[5, 6, 4, 2, 3, 5] keeps=[16, 24, 64, 64, 32] 93s
+ALL DONE 3747s
