@@ -1,10 +1,9 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
-title: "BEACON: Budget-exact joint channel pruning and mixed-precision quantization for real-time audio, image and inertial-sensor inference"
-version: "1.0"
-date-released: 2026-12-12
+title: "BEACON: Exact dependency-aware joint channel pruning and mixed-precision quantization under size and on-device latency budgets"
+version: "2.0.0"
+date-released: 2026-12-20
 license: MIT
-doi: 10.5281/zenodo.25124587
 repository-code: "https://github.com/kapopat1980/beacon-joint-pruning-quantization"
 identifiers:
   - type: doi
@@ -24,5 +23,5 @@ keywords:
   - mixed-precision quantization
   - structured pruning
   - dynamic programming
+  - hardware-aware optimization
   - on-device inference
-  - TinyML

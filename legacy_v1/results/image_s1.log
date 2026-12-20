@@ -1,0 +1,36 @@
+  [fp32 image s1] ep0 val=0.7866
+  [fp32 image s1] ep1 val=0.8130
+  [fp32 image s1] ep2 val=0.8602
+  [fp32 image s1] ep3 val=0.8960
+  [fp32 image s1] ep4 val=0.9142
+  [fp32 image s1] ep5 val=0.8876
+  [fp32 image s1] ep6 val=0.9232
+  [fp32 image s1] ep7 val=0.9288
+  [fp32 image s1] ep8 val=0.9296
+  [fp32 image s1] ep9 val=0.9326
+pretrain done 591s
+FP32 acc=0.9240  A8-only acc=0.9233  N_W=121232
+sensitivity tables 132s
+B=4 PTQ-Uniform    acc=0.9159 (pre 0.9159) size=62.22KB CR=7.6 macs=8.69M bits=[8, 4, 4, 4, 4, 8] keeps=[16, 32, 48, 64, 128] 15s
+B=4 QAT-Uniform    acc=0.9211 (pre 0.9159) size=62.22KB CR=7.6 macs=8.69M bits=[8, 4, 4, 4, 4, 8] keeps=[16, 32, 48, 64, 128] 74s
+B=4 L1Prune+QAT4   acc=0.9218 (pre 0.9180) size=61.14KB CR=7.8 macs=8.59M bits=[8, 4, 4, 4, 4, 8] keeps=[16, 32, 48, 63, 127] 75s
+B=4 HAWQ-MP        acc=0.9216 (pre 0.9227) size=59.97KB CR=7.9 macs=8.69M bits=[8, 8, 8, 6, 2, 8] keeps=[16, 32, 48, 64, 128] 72s
+B=4 Proposed       acc=0.9230 (pre 0.9224) size=61.09KB CR=7.8 macs=8.69M bits=[8, 6, 6, 5, 3, 8] keeps=[16, 32, 48, 64, 128] 88s
+B=3 PTQ-Uniform    acc=0.9005 (pre 0.9005) size=47.59KB CR=10.0 macs=8.69M bits=[8, 3, 3, 3, 3, 8] keeps=[16, 32, 48, 64, 128] 14s
+B=3 QAT-Uniform    acc=0.9210 (pre 0.9005) size=47.59KB CR=10.0 macs=8.69M bits=[8, 3, 3, 3, 3, 8] keeps=[16, 32, 48, 64, 128] 71s
+B=3 L1Prune+QAT4   acc=0.9136 (pre 0.3953) size=46.48KB CR=10.2 macs=6.48M bits=[8, 4, 4, 4, 4, 8] keeps=[14, 28, 41, 55, 110] 54s
+B=3 HAWQ-MP        acc=0.9222 (pre 0.9230) size=46.72KB CR=10.2 macs=8.69M bits=[8, 6, 5, 4, 2, 6] keeps=[16, 32, 48, 64, 128] 70s
+B=3 Proposed       acc=0.9216 (pre 0.9009) size=46.66KB CR=10.2 macs=8.69M bits=[8, 3, 3, 3, 3, 2] keeps=[16, 32, 48, 64, 128] 101s
+B=3 Prop-noKD      acc=0.9201 (pre 0.9009) size=46.66KB CR=10.2 macs=8.69M bits=[8, 3, 3, 3, 3, 2] keeps=[16, 32, 48, 64, 128] 101s
+B=3 Prop-bitsOnly  acc=0.9216 (pre 0.9009) size=46.66KB CR=10.2 macs=8.69M bits=[8, 3, 3, 3, 3, 2] keeps=[16, 32, 48, 64, 128] 122s
+B=3 Prop-L1rank    acc=0.9216 (pre 0.9009) size=46.66KB CR=10.2 macs=8.69M bits=[8, 3, 3, 3, 3, 2] keeps=[16, 32, 48, 64, 128] 125s
+B=3 HAWQ-MP+KD     acc=0.9233 (pre 0.9230) size=46.72KB CR=10.2 macs=8.69M bits=[8, 6, 5, 4, 2, 6] keeps=[16, 32, 48, 64, 128] 122s
+B=2 PTQ-Uniform    acc=0.3135 (pre 0.3135) size=32.97KB CR=14.4 macs=8.69M bits=[8, 2, 2, 2, 2, 8] keeps=[16, 32, 48, 64, 128] 20s
+B=2 QAT-Uniform    acc=0.9124 (pre 0.3135) size=32.97KB CR=14.4 macs=8.69M bits=[8, 2, 2, 2, 2, 8] keeps=[16, 32, 48, 64, 128] 100s
+B=2 L1Prune+QAT4   acc=0.8731 (pre 0.1000) size=31.92KB CR=14.9 macs=4.38M bits=[8, 4, 4, 4, 4, 8] keeps=[11, 23, 34, 45, 91] 97s
+B=2 HAWQ-MP        acc=0.8944 (pre 0.1806) size=31.93KB CR=14.9 macs=8.69M bits=[2, 2, 2, 2, 2, 2] keeps=[16, 32, 48, 64, 128] 97s
+B=2 Proposed       acc=0.9135 (pre 0.4832) size=31.92KB CR=14.9 macs=6.89M bits=[8, 5, 3, 3, 2, 2] keeps=[16, 24, 48, 64, 96] 120s
+B=1.5 L1Prune+QAT4   acc=0.8187 (pre 0.1046) size=24.07KB CR=19.7 macs=3.29M bits=[8, 4, 4, 4, 4, 8] keeps=[10, 20, 29, 39, 78] 96s
+B=1.5 L1Prune+QAT2   acc=0.8927 (pre 0.1303) size=24.24KB CR=19.6 macs=6.29M bits=[8, 2, 2, 2, 2, 8] keeps=[14, 27, 41, 54, 109] 96s
+B=1.5 Proposed       acc=0.9097 (pre 0.4792) size=24.38KB CR=19.5 macs=6.21M bits=[8, 4, 3, 3, 2, 5] keeps=[16, 32, 48, 32, 128] 120s
+ALL DONE 2584s
