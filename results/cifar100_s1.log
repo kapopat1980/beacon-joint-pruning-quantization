@@ -1,0 +1,57 @@
+  pretrain ep0 val=0.0652
+  pretrain ep10 val=0.4420
+  pretrain ep20 val=0.4600
+  pretrain ep30 val=0.5192
+  pretrain ep40 val=0.5580
+  pretrain ep50 val=0.5354
+  pretrain ep60 val=0.5580
+  pretrain ep70 val=0.5804
+  pretrain ep80 val=0.6076
+  pretrain ep90 val=0.6514
+  pretrain ep100 val=0.6728
+  pretrain ep110 val=0.7076
+  pretrain ep111 val=0.7068
+  pretrain ep112 val=0.7074
+  pretrain ep113 val=0.7094
+  pretrain ep114 val=0.7076
+  pretrain ep115 val=0.7088
+  pretrain ep116 val=0.7098
+  pretrain ep117 val=0.7104
+  pretrain ep118 val=0.7094
+  pretrain ep119 val=0.7104
+== cifar100 seed 1: FP32 test acc 0.7109
+B=4 PTQ-Uniform        acc=0.6425 pre=0.6425 size=405.4KB macs=23.75M (8s)
+B=4 QAT-Uniform        acc=0.7054 pre=0.6425 size=405.4KB macs=23.75M (372s)
+B=4 HAWQ-MP            acc=0.7053 pre=0.6948 size=373.9KB macs=23.75M (372s)
+B=4 GroupPrune+QAT4    acc=0.7066 pre=0.1952 size=372.7KB macs=21.47M (372s)
+B=4 TwoStage           acc=0.7113 pre=0.6948 size=373.9KB macs=23.75M (372s)
+B=4 BEACON             acc=0.7033 pre=0.6982 size=373.8KB macs=18.46M (372s)
+B=4 RandomSearch       acc=0.6503 pre=0.0192 size=247.7KB macs=11.78M (370s)
+B=3 PTQ-Uniform        acc=0.1574 pre=0.1574 size=336.6KB macs=23.75M (8s)
+B=3 QAT-Uniform        acc=0.7009 pre=0.1574 size=336.6KB macs=23.75M (372s)
+B=3 HAWQ-MP            acc=0.7042 pre=0.4368 size=297.3KB macs=23.75M (372s)
+B=3 GroupPrune+QAT4    acc=0.6895 pre=0.0100 size=294.3KB macs=16.47M (371s)
+B=3 TwoStage           acc=0.7066 pre=0.4368 size=297.3KB macs=23.75M (372s)
+B=3 BEACON             acc=0.7083 pre=0.6969 size=297.2KB macs=18.46M (372s)
+B=3 BEACON-oneshot     acc=0.7092 pre=0.6969 size=297.2KB macs=18.46M (372s)
+B=3 BEACON-bitsOnly    acc=0.7109 pre=0.6251 size=297.2KB macs=23.75M (372s)
+B=3 BEACON-noKD        acc=0.6904 pre=0.6969 size=297.2KB macs=18.46M (316s)
+B=3 BEACON-KLdamage    acc=0.7087 pre=0.7034 size=297.2KB macs=18.24M (372s)
+B=3 RandomSearch       acc=0.6932 pre=0.0595 size=273.2KB macs=15.28M (371s)
+B=2 PTQ-Uniform        acc=0.0100 pre=0.0100 size=267.8KB macs=23.75M (8s)
+B=2 QAT-Uniform        acc=0.6664 pre=0.0100 size=267.8KB macs=23.75M (372s)
+B=2 HAWQ-MP            acc=0.6620 pre=0.0102 size=220.7KB macs=23.75M (372s)
+B=2 GroupPrune+QAT4    acc=0.6049 pre=0.0100 size=219.5KB macs=11.74M (369s)
+B=2 TwoStage           acc=0.6642 pre=0.0102 size=220.7KB macs=23.75M (371s)
+B=2 BEACON             acc=0.7057 pre=0.6540 size=220.6KB macs=17.20M (372s)
+B=2 BEACON-oneshot     acc=0.7079 pre=0.6330 size=220.6KB macs=16.98M (372s)
+B=2 BEACON-bitsOnly    acc=0.6653 pre=0.0102 size=220.7KB macs=23.75M (372s)
+B=2 BEACON-noKD        acc=0.7021 pre=0.6540 size=220.6KB macs=17.20M (315s)
+B=2 BEACON-KLdamage    acc=0.7067 pre=0.6574 size=220.6KB macs=17.20M (372s)
+B=2 RandomSearch       acc=0.6873 pre=0.0539 size=216.8KB macs=15.56M (371s)
+B=1.5 GroupPrune+QAT4    acc=0.0100 pre=0.0100 size=181.4KB macs=9.41M (367s)
+B=1.5 GroupPrune+QAT2    acc=0.0100 pre=0.0100 size=180.0KB macs=14.25M (367s)
+B=1.5 TwoStage           acc=0.3224 pre=0.0100 size=182.3KB macs=14.00M (369s)
+B=1.5 BEACON             acc=0.7042 pre=0.5351 size=182.3KB macs=15.48M (371s)
+B=1.5 RandomSearch       acc=0.6646 pre=0.0313 size=179.8KB macs=13.46M (370s)
+SEED 1 DONE

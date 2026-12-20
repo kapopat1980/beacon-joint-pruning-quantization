@@ -1,0 +1,18 @@
+== cifar100 seed 1: dense INT8 predicted latency 1055 us
+3T0.75   BEACON-HW        acc=0.7069 pre=0.6562 size=297.0KB lat=785us (385s)
+3T0.75   GroupPrune-HW    acc=0.6377 pre=0.0100 size=270.4KB lat=783us (383s)
+3T0.75   TwoStage-HW      acc=0.5425 pre=0.0100 size=296.0KB lat=783us (383s)
+3T0.75   RandomSearch-HW  acc=0.6621 pre=0.0305 size=211.4KB lat=787us (384s)
+3T0.6    BEACON-HW        acc=0.6995 pre=0.2514 size=297.2KB lat=630us (382s)
+3T0.6    GroupPrune-HW    acc=0.0100 pre=0.0100 size=268.3KB lat=628us (380s)
+3T0.6    TwoStage-HW      acc=0.0100 pre=0.0100 size=251.0KB lat=628us (380s)
+3T0.6    RandomSearch-HW  acc=0.3559 pre=0.0099 size=154.0KB lat=628us (380s)
+2T0.75   BEACON-HW        acc=0.7056 pre=0.6367 size=220.6KB lat=785us (384s)
+2T0.75   GroupPrune-HW    acc=0.5886 pre=0.0100 size=199.3KB lat=783us (383s)
+2T0.75   TwoStage-HW      acc=0.5020 pre=0.0100 size=220.6KB lat=783us (382s)
+2T0.75   RandomSearch-HW  acc=0.6792 pre=0.0413 size=217.7KB lat=782us (382s)
+2T0.6    BEACON-HW        acc=0.7012 pre=0.2256 size=220.6KB lat=615us (382s)
+2T0.6    GroupPrune-HW    acc=0.3179 pre=0.0100 size=220.2KB lat=628us (380s)
+2T0.6    TwoStage-HW      acc=0.0100 pre=0.0100 size=220.7KB lat=628us (379s)
+2T0.6    RandomSearch-HW  acc=0.2855 pre=0.0134 size=155.5KB lat=631us (380s)
+SEED 1 DONE

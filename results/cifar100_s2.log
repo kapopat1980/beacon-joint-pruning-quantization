@@ -1,0 +1,46 @@
+  pretrain ep0 val=0.0682
+  pretrain ep10 val=0.4002
+  pretrain ep20 val=0.5082
+  pretrain ep30 val=0.5152
+  pretrain ep40 val=0.5422
+  pretrain ep50 val=0.5310
+  pretrain ep60 val=0.5892
+  pretrain ep70 val=0.5874
+  pretrain ep80 val=0.6088
+  pretrain ep90 val=0.6506
+  pretrain ep100 val=0.6792
+  pretrain ep110 val=0.7084
+  pretrain ep111 val=0.7152
+  pretrain ep112 val=0.7142
+  pretrain ep113 val=0.7212
+  pretrain ep114 val=0.7230
+  pretrain ep115 val=0.7236
+  pretrain ep116 val=0.7242
+  pretrain ep117 val=0.7244
+  pretrain ep118 val=0.7248
+  pretrain ep119 val=0.7224
+== cifar100 seed 2: FP32 test acc 0.7130
+B=4 PTQ-Uniform        acc=0.6241 pre=0.6241 size=405.4KB macs=23.75M (8s)
+B=4 QAT-Uniform        acc=0.7099 pre=0.6241 size=405.4KB macs=23.75M (373s)
+B=4 HAWQ-MP            acc=0.7142 pre=0.6809 size=373.9KB macs=23.75M (372s)
+B=4 GroupPrune+QAT4    acc=0.7135 pre=0.2054 size=372.7KB macs=21.47M (372s)
+B=4 TwoStage           acc=0.7097 pre=0.6809 size=373.9KB macs=23.75M (373s)
+B=4 BEACON             acc=0.7112 pre=0.7045 size=368.0KB macs=18.89M (372s)
+B=4 RandomSearch       acc=0.6901 pre=0.0195 size=209.5KB macs=12.35M (370s)
+B=3 PTQ-Uniform        acc=0.2120 pre=0.2120 size=336.6KB macs=23.75M (8s)
+B=3 QAT-Uniform        acc=0.7072 pre=0.2120 size=336.6KB macs=23.75M (372s)
+B=3 HAWQ-MP            acc=0.7130 pre=0.5081 size=297.3KB macs=23.75M (372s)
+B=3 GroupPrune+QAT4    acc=0.7065 pre=0.0167 size=294.3KB macs=16.47M (371s)
+B=3 TwoStage           acc=0.7109 pre=0.5081 size=297.3KB macs=23.75M (372s)
+B=3 BEACON             acc=0.7100 pre=0.6987 size=297.2KB macs=18.64M (372s)
+B=3 BEACON-oneshot     acc=0.7093 pre=0.6987 size=297.2KB macs=18.64M (372s)
+B=3 BEACON-bitsOnly    acc=0.7101 pre=0.6251 size=297.3KB macs=23.75M (372s)
+B=3 BEACON-noKD        acc=0.7022 pre=0.6987 size=297.2KB macs=18.64M (316s)
+time limit reached, skipping BEACON-KLdamage 3
+time limit reached, skipping PTQ-Uniform 2
+time limit reached, skipping QAT-Uniform 2
+time limit reached, skipping HAWQ-MP 2
+time limit reached, skipping GroupPrune+QAT4 2
+time limit reached, skipping GroupPrune+QAT4 1.5
+time limit reached, skipping GroupPrune+QAT2 1.5
+SEED 2 DONE
